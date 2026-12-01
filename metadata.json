@@ -1,0 +1,6 @@
+{
+  "name": "Keystone Building Supply — Contractor Portal",
+  "description": "B2B Contractor Ordering & Delivery Tracking Portal prototype for Keystone Building Supply across Houston, Dallas, Baton Rouge, and Jackson distribution centers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
